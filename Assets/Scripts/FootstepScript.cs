@@ -31,13 +31,14 @@ public class FootstepAudio : MonoBehaviour
 
     void OnEnable()
     {
-        // Subscribe to New Input System movement
+        //New Input System movement when player is moving
         playerInput.actions["Move"].performed += OnMove;
         playerInput.actions["Move"].canceled += OnMove;
     }
 
     void OnDisable()
     {
+        //New Input System movement when player stops moving
         playerInput.actions["Move"].performed -= OnMove;
         playerInput.actions["Move"].canceled -= OnMove;
     }
