@@ -33,7 +33,7 @@ public class FuelManager : MonoBehaviour
         // Check whether this was the final fuel can.
         if (collectedFuelCans >= totalFuelCans)
         {
-            ShowSubtitle("It's full, I have to go back");
+            ShowSubtitle("Are those eyes? I have to leave");
         }
         else
         {
